@@ -65,20 +65,25 @@ export function registerPackageJsonTools(server: McpServer) {
       }
 
       const pm = await detectPackageManager()
-      const cmdArgs = args?.length ? ['run', script, '--', ...args] : ['run', script]
+      const cmdArgs = args?.length
+        ? ['--reporter=ndjson', 'run', script, '--', ...args]
+        : ['--reporter=ndjson', 'run', script]
 
       const result = await runCommand(pm, cmdArgs, {
         cwd: dirname(fullPath),
         timeout: 180_000,
       })
 
+      const output = result.all || [result.stdout, result.stderr].filter(Boolean).join('\n')
+
       return {
         content: [{
           type: 'text',
           text: result.ok
-            ? (result.stdout || result.all || `✓ ${pm} run ${script}`)
-            : `Command failed (${result.code}):\n${result.stderr || result.stdout || result.all}`,
+            ? (output || `✓ ${pm} run ${script}`)
+            : `Command failed (${result.code}):\n${output || '(no output)'}`,
         }],
+        isError: !result.ok,
       }
     },
   )
