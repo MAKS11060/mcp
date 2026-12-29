@@ -11,6 +11,7 @@
     "start": "deno run -A --env-file src/cli.ts",
     "start2": "deno run -A src/cli.ts",
     "tc": "tsc --noEmit",
+    "test:output": "node -e \"console.log('stdout-test'); console.error('stderr-test'); process.exit(1)\"",
     "fmt": "dprint fmt",
     "lint": "dprint check",
     "test": "deno test --node-modules-dir=auto --no-check --no-lock -A tests",
@@ -22,16 +23,16 @@
     "schema": "deno run --allow-read --allow-write scripts/generate-schema.ts"
   },
   "dependencies": {
-    "@hono/mcp": "^0.3.2",
-    "@modelcontextprotocol/sdk": "^1.32.0",
-    "execa": "^10.0.1",
-    "hono": "^4.13.13",
-    "zod": "^4.6.5"
+    "@hono/mcp": "^0.3.6",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "execa": "^10.2.1",
+    "hono": "^4.13.28",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/deno": "^2.7.0",
-    "@types/node": "^26.6.4",
-    "typescript": "^7.0.2"
+    "@types/deno": "^2.7.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@12.9.1"
+  "packageManager": "pnpm@12.31.0"
 }
