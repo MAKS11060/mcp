@@ -2,5 +2,6 @@ allowBuilds:
   "@maks11060/ts-net": true
 minimumReleaseAgeExclude:
   - "@maks11060/serve@0.0.1"
+  - "@hono/mcp@0.4.4"
 onlyBuiltDependencies:
   - esbuild

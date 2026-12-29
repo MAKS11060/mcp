@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@hono/mcp':
-        specifier: ^0.3.6
-        version: 0.3.6(@modelcontextprotocol/sdk@1.32.3(zod@4.6.7))(hono-rate-limiter@0.5.5(hono@4.13.28))(hono@4.13.28)(zod@4.6.7)
+        specifier: ^0.4.4
+        version: 0.4.4(@modelcontextprotocol/sdk@1.32.3(zod@4.6.7))(hono-rate-limiter@0.5.5(hono@5.0.6))(hono@5.0.6)(zod@4.6.7)
       '@modelcontextprotocol/sdk':
         specifier: ^1.32.3
         version: 1.32.3(zod@4.6.7)
@@ -195,8 +195,8 @@ importers:
         specifier: ^10.2.1
         version: 10.2.1
       hono:
-        specifier: ^4.13.28
-        version: 4.13.28
+        specifier: ^5.0.6
+        version: 5.0.6
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -213,8 +213,8 @@ importers:
 
 packages:
 
-  '@hono/mcp@0.3.6':
-    resolution: {integrity: sha512-HB8kL/HlM1KsF4jBOE+M+8Wp9i/scCRMxF+pyNZCPhehAEGemN7IAgpMX6wbEW2NkdjOiHQA4YPOfNSvTrRhXA==}
+  '@hono/mcp@0.4.4':
+    resolution: {integrity: sha512-4E0kMgLJAj2DNq3qMAeVU9bzZJqPvk+ShoDKMTL0aOUDUJg//DNS+6aKwTgRBrgSWZ3yFdGBqU9DLSpU5KrDBg==}
     peerDependencies:
       '@modelcontextprotocol/sdk': ^1.32.2
       hono: '*'
@@ -574,6 +574,10 @@ packages:
     resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
+  hono@5.0.6:
+    resolution: {integrity: sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ==}
+    engines: {node: '>=22.12.0'}
+
   http-errors@2.0.1:
     resolution: {integrity: sha512-4FbRdAX+bSdmo4AUFuS0WNiPz8NgFt+r8ThgNWmlrjQjt1Q7ZR9+zTlce2859x4KSXrwIsaeTqDoKQmtP8pLmQ==}
     engines: {node: '>= 0.8'}
@@ -826,11 +830,11 @@ packages:
 
 snapshots:
 
-  '@hono/mcp@0.3.6(@modelcontextprotocol/sdk@1.32.3(zod@4.6.7))(hono-rate-limiter@0.5.5(hono@4.13.28))(hono@4.13.28)(zod@4.6.7)':
+  '@hono/mcp@0.4.4(@modelcontextprotocol/sdk@1.32.3(zod@4.6.7))(hono-rate-limiter@0.5.5(hono@5.0.6))(hono@5.0.6)(zod@4.6.7)':
     dependencies:
       '@modelcontextprotocol/sdk': 1.32.3(zod@4.6.7)
-      hono: 4.13.28
-      hono-rate-limiter: 0.5.5(hono@4.13.28)
+      hono: 5.0.6
+      hono-rate-limiter: 0.5.5(hono@5.0.6)
       pkce-challenge: 5.0.2
       zod: 4.6.7
 
@@ -1151,11 +1155,13 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono-rate-limiter@0.5.5(hono@4.13.28):
+  hono-rate-limiter@0.5.5(hono@5.0.6):
     dependencies:
-      hono: 4.13.28
+      hono: 5.0.6
 
   hono@4.13.28: {}
+
+  hono@5.0.6: {}
 
   http-errors@2.0.1:
     dependencies:
